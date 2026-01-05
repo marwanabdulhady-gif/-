@@ -1,0 +1,7 @@
+{
+  "name": "مصداح - Misdah AI Voice Platform",
+  "description": "منصة مصداح لتحويل النصوص إلى صوت احترافي. Misdah AI Text to Speech Platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
